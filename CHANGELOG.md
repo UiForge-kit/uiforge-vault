@@ -3,7 +3,7 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## 1.0.0 (unreleased)
+## 1.0.0 - 2026-11-25
 
 ### Added
 - File explorer: nested folders, list and grid views, sorting, filters by type and tag, multi-select with action bar, drag and drop to move, favorites, recents, trash.

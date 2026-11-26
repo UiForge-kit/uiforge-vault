@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Vault",
   shortName: "Vault",
-  tagline: "Template open source de gestion électronique de documents",
+  tagline: "Template de gestion électronique de documents",
   description:
     "Base Next.js prête à brancher sur votre API : explorateur de fichiers, upload avec progression, trois thèmes. Workflow, versions, partage, rôles, audit et tableau de bord sont disponibles en Pro.",
   repository: "https://github.com/UiForge-kit/uiforge-vault",
